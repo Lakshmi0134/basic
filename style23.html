@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    /**{
+        margin: 0px;
+    }
+    nav{
+        background-color: antiquewhite;
+        padding: 20px;
+        align-items: center;
+        display:flex;
+        position:fixed;
+        
+    }
+    #b{
+        display: flex;
+        align-items: center;
+        padding-right: 150px;
+    }
+    #a{
+        padding-left: 150px;
+    }
+    a{
+        padding-right: 15px;
+        text-decoration: none;
+        color: aquamarine;
+    }
+    a:hover{
+        color:brown;
+    }
+    input{
+        border: 1px solid grey;
+        border-radius: 50px;
+        padding-right:100px;
+    }
+    #a{
+        position:absolute;
+    }
+    img{
+        left: 150px;
+    top:150px;
+    position:relative;
+    
+    
+}*/
+/*#b{
+    display:flex;
+    gap:30px;
+    animation:demo 4s infinite;
+}*/
+/*@keyframes demo {
+    0%{
+        background-color:red ;
+    }
+    20%{
+        background-color: green;
+    }
+    50%{
+        background-color: yellow;
+    }
+    75%{
+        background-color: pink;
+    }
+    100%{
+        background-color: red;
+    }
+    
+}*/
+/*@keyframes demo {
+    from{
+        transform: translate(1000px);
+    }
+    to{
+        transform: translate(-1000px);
+    }
+    
+}
+button{
+    margin: 50px;
+}
+footer{
+    background-color:rgb(10%,20%,20%,0.2);
+
+}*/
+
+    </style>
+    </head>
+<body>
+    <script>
+        let a={"name":"arun","age":23};
+        a.contact=1234566767;
+        delete a["name"];
+        let b=JSON.stringify(a);
+        document.write(b);
+        let c=JSON.parse(b);
+        document.write(c);
+    </script>
+    
+</body>
+<footer>
+    <p>www.gmail.com</p>
+</footer>
+</html>
